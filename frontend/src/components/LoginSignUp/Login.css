@@ -1,0 +1,95 @@
+.login{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.login-left{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 30px;
+    max-width: 400px;
+}
+.login-left h1{
+    font-size: 35px;
+    color: #0F172A;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+.login-left p{
+    font-size: 16px;
+    font-weight: 400;
+    color: #475569;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+.inputs{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+
+}
+.form-input{
+    /* width: 400px; */
+    width: 100%;
+    padding: 15px 0;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    background-color: #FFFFFF;
+    border: 1px solid #CBD5E1;
+    color: #0F172A;
+    padding-left: 10px;
+}
+.box1{
+    margin-bottom: 10px;
+}
+.form-input-btn{
+    margin-top: 30px;
+    width: 410px;
+    background-color: #2563EB;
+    padding: 15px 0;
+    border: none;
+    text-align: center;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight:500 ;
+}
+.login-left .form-input-text{
+    font-size: 14px;
+    padding-top: 15px;
+}
+
+.google-login-wrapper {
+  margin-top: 15px;
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+}
+
+/* Optional card-style background */
+.google-login-wrapper > div {
+  border-radius: 8px;
+}
+.login-right-image{
+    width: 500px;
+    height: auto;
+    padding-top: 10px;
+    padding-right: 80px;
+}
+.login-left .register{
+    font-size: 14px;
+    font-weight: 400;
+    color: #475569;
+    margin: 0;
+    padding-top: 10px;
+}
+.login-left .register span{
+    color:#2563EB;
+    cursor: pointer;
+}
+.register-link{
+    text-decoration: none;
+}

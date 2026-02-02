@@ -1,0 +1,134 @@
+.hr-dashboard {
+  width: 90%;
+  max-width: 1200px;
+  /* margin: 40px auto; */
+  margin: 0 40px 0 40px;
+  font-family: 'Inter', sans-serif;
+}
+
+.dashboard-header {
+  text-align: center;
+  margin-bottom:30px;
+}
+
+.dashboard-header h1 {
+  font-size: 2.1rem;
+  color: #1e293b;
+  font-weight: 800;
+  letter-spacing: -1px;
+  margin: 0;
+  padding: 0;
+}
+
+.upload-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  margin-bottom: 20px;
+}
+
+.upload-section {
+  background: #ffffff;
+  padding: 20px 40px 40px 40px;
+  border-radius: 20px;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+}
+
+.jd-textarea {
+  width: 100%;
+  height:200px; /* Gives plenty of room for long JDs */
+  /* padding: 20px; */
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  background: #f8fafc;
+  resize: none;
+  font-family: inherit;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+.jd-textarea:focus {
+  outline: none;
+  border-color: #1D4ED8;
+  background: #fff;
+}
+
+.drop-zone {
+  position: relative;
+  border: 2px dashed #cbd5e0;
+   height: 200px; /*Match the height of the textarea */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: #f8fafc;
+  transition: 0.3s ease;
+}
+
+.drop-zone.highlight {
+  border-color: #1D4ED8;
+  background: #eff6ff;
+}
+
+.drop-zone input {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.action-footer{
+  display: flex;
+  justify-content: center;
+  padding-bottom: 30px;
+}
+
+.analyze-btn {
+  align-items: center;
+  background-color: #1D4ED8;
+  color: white;
+  padding: 10px 50px;
+  border: none;
+  /* border-radius: 12px; */
+  font-size: 1.25rem;
+  font-weight: 700;
+  cursor: pointer;
+  /* transition: all 0.3s ease; */
+}
+
+.file-hint {
+  font-size: 0.8rem;
+  color: #94a3b8;
+  margin-top: 10px;
+}
+
+
+.results-section {
+  margin-top: 40px;
+  padding: 20px;
+}
+
+.result-card {
+  background: #fff;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.download-btn{
+    font-size: 14px;
+    padding: 10px 18px;
+    border: none;
+    background-color: #2563EB;
+    color: #FFFFFF;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+}
+/* .download-btn:hover {
+  background-color: #0f172a;
+} */
