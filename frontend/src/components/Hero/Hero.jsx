@@ -4,7 +4,7 @@ import image from '../../assets/hero.jpeg';
 import {Link} from 'react-router-dom'
 const Hero = () => {
   return (
-    // hero section
+    // hero section of the landing page
     <div>
       <div className="hero">
         <div className="hero-left">
